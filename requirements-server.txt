@@ -1,0 +1,8 @@
+# Headless scanner (no tkinter / no GUI needed)
+ccxt
+pandas
+numpy
+matplotlib
+mplfinance
+python-dotenv
+requests

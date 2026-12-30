@@ -1,0 +1,15 @@
+{
+  "gap_pct": 0.3,
+  "use_price_distance": true,
+  "use_candle_distance": true,
+  "use_span_a": true,
+  "use_span_b": true,
+  "jobs": ["kt", "stoch"],
+  "kt_timeframes": ["30m", "1h"],
+  "stoch_timeframes": ["30m"],
+  "stoch_k_max": 1.0,
+  "stoch_forming": false,
+  "markets": ["Crypto", "Stocks", "Commodities"],
+  "paused": false,
+  "max_photos_per_scan": 30
+}

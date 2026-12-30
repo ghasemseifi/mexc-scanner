@@ -1,0 +1,17 @@
+# systemd unit: sudo cp kt-bot.service /etc/systemd/system/ && sudo systemctl enable --now kt-bot
+# Edit User and the two paths to match where you unpacked the project.
+[Unit]
+Description=Kijun/Tenkan parallel scanner (Telegram)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/trader-sharks
+ExecStart=/opt/trader-sharks/venv/bin/python kt_telegram_bot.py
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
