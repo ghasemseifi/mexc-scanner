@@ -6,4 +6,4 @@ matplotlib
 mplfinance
 python-dotenv
 requests
-six
+
